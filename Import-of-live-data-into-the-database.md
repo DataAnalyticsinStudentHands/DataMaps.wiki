@@ -1,4 +1,15 @@
+### Import
 
+The system reads the incoming files as they arrive and uses the incoming data folder as indicator for the site (e.g. incoming/UHCBH_DAQFactory will result in data points for site 482010570 (UH Clear Broke Highschool).
+
+We will use the flags as reported in the 10s data files. 
+
+In addition, the system checks certain measurements and flags them with a 9(N):
+a) Wind Speed > 35 m/s (flags both WS and WD)
+b) NOx < -1 ppbv
+c) O3 > 250 ppbv
+
+Those data points will not be taken into account for 5 min average calculations.
 ### Flag and data calculation for 5 minute aggregated data
 
 The datapoint will be calculated as the average of the available data points for the whole period.
