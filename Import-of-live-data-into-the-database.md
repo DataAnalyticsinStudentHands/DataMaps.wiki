@@ -1,2 +1,8 @@
 
-<div style="width: 640px; height: 480px; margin: 10px; position: relative;"><iframe allowfullscreen frameborder="0" style="width:640px; height:480px" src="https://www.lucidchart.com/documents/embeddedchart/d28fb195-2450-4ef6-8e1a-cb0fdaa093c4" id="w4QkXfYYHDhz"></iframe></div>
+### Flag and data calculation for 5 minute aggregated data
+
+The datapoint will be calculated as the average of the available data points for the whole period.
+
+Only if 75% of all data points in the period the data point will be flagged with a "K"(valid).
+
+If there are not enough valid data points, the algorithm checks the flags of the 10 second data for the whole period and finds out which flag is the majority. The calculated data point will be flagged according to the majority.
