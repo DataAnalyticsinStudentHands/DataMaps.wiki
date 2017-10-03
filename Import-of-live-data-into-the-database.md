@@ -17,3 +17,17 @@ The datapoint will be calculated as the average of the available data points for
 Only if 75% of all data points in the period the data point will be flagged with a "K"(valid).
 
 If there are not enough valid data points, the algorithm checks the flags of the 10 second data for the whole period and finds out which flag is the majority. The calculated data point will be flagged according to the majority.
+
+The following Table shows all flag values that the system can deal with (anything else might cause problems)
+
+| Flag Value | Flag Description | Flag Label | Color 5min Data |
+|------------|------------------|------------|-----------------|
+| 0          | zero             | Q          | orange           |
+| 1          | valid            | K          | red (#BF0B23)   |
+| 2          | span             | Q          | orange          |
+| 3          | span             | Q          | orange          |
+| 4          | span             | Q          | orange          |
+| 5          | span             | Q          | orange          |
+| 8          | maintenance      | P          | grey            |
+| 9          | offline          | N          | black           |
+
